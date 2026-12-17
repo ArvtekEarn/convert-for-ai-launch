@@ -64,7 +64,7 @@
   <p class="note">Your email is used only for this launch message and is never shared. It is stored by our form provider (Netlify) and deleted after the launch or on request.</p>
 
   <h2>Real output, not a mock-up</h2>
-  <p class="note">The app isn’t out yet, so there are no screenshots. Below is real output of our converter rules on public sample files: both come from our Python prototype. The app uses the same rules; the scanned-page sample comes when our Mac build returns it.</p>
+  <p class="note">The app isn’t out yet, so there are no screenshots. Below is real output of our converter rules on public sample files: the text PDF and the Word file come from our Python prototype, the scan from our Swift build on macOS with Apple’s text recognition. The app uses the same rules.</p>
   <h3>1 · Word file → Markdown (full output)</h3>
   <div class="sample"><div class="panel"><h3>Input: project-brief.docx</h3><p>A one-page brief with a title, headings, a bulleted list, a 4-row table, bold and italic. <a href="samples/project-brief.docx">Download it</a>.</p></div><div class="panel"><h3>Output: Markdown, ≈ 118 tokens</h3><pre># Website Redesign: Project Brief
 
@@ -98,6 +98,15 @@ Large language models (LLMs) are becoming a crucial building block in developing
 Our insight is to use multi-agent conversations to achieve it. There are at least three reasons confirming its general feasibility and utility thanks to recent advances in LLMs: First, because chatoptimized LLMs (e.g., GPT-4) show the ability to incorporate feedback, LLM agents can cooperate through conversations with each other or human(s), e.g., a dialog where agents provide and seek reasoning, observations, critiques, and validation. Second, because a single LLM can exhibit a …
 
 [cut here for the page; full output in the download]</pre></div></div>
+  <h3>3 · Scanned page → Markdown with on-device OCR (Swift + Apple Vision, macOS)</h3>
+  <div class="sample"><div class="panel"><h3>Input: a scanned book page (no text layer)</h3><p><img src="samples/huck-finn-scan.jpg" alt="Scanned page of Huckleberry Finn, chapter 3" style="width:100%;height:auto;border-radius:6px"></p></div><div class="panel"><h3>Output: Markdown, ≈ 358 tokens</h3><pre># Chapter
+
+WELL, I got a good going-over in the morning, from old Miss Watson, on account of my clothes; but the widow she didn&#x27;t scold, but only cleaned off the grease and clay and looked so sorry that I thought I would behave a while if I could. Then Miss Watson she took me in the closet and prayed, but nothing come of it. She told me to pray every day, and whatever I asked for I would get it. But it warn&#x27;t so. I tried it. Once I got a fish-line, but no hooks. It warn&#x27;t any good to me without hooks. I tried for the hooks three or four times, but somehow I couldn&#x27;t make it work. By-and-by, one day, I asked Miss Watson to try for me, but she said I was a fool. She never told me why, and I couldn&#x27;t make it out no way.
+
+I set down, one time, back in the woods, and had a long think about it. I says to myself, if a body can get anything they pray for, why don&#x27;t Deacon Winn get back the money he lost on pork? Why can&#x27;t the widow get back her silver snuff-box that was stole? Why can&#x27;t Miss Watson fat up? No, says I to myself, there ain&#x27;t nothing in it. I went and told the widow about it, and she said the thing a body could get by praying for it was &quot; spiritual gifts.&quot; This was too many for me, but she told me what she meant—I must help other people, and do everything I could for other people, and look out for them all the time, and never think about myself. This was including Miss Watson,
+
+MISS WATSON&#x27;S LECTURE.
+</pre></div></div>
 
   <h2>Price</h2>
   <table class="price">
